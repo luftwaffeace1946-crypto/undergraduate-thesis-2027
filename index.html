@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2027届本科毕业论文选题参考手册</title>
+  <style>
+    :root{
+      --bg:#05070d; --card:#0b1220; --card2:#0f1a2b; --text:#eaf2ff; --muted:#8fa3b8;
+      --line:rgba(72,164,255,.24); --blue:#35baff; --green:#2ee6b7; --orange:#ff9d2e;
+      --purple:#b78cff; --softBlue:rgba(53,186,255,.12); --softGreen:rgba(46,230,183,.12); --softOrange:rgba(255,157,46,.14);
+      --shadow:0 12px 30px rgba(0,0,0,.28);
+    }
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{
+      margin:0;color:var(--text);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;
+      line-height:1.65;
+      background:
+        radial-gradient(circle at 10% 8%, rgba(53,186,255,.20), transparent 28%),
+        radial-gradient(circle at 92% 0%, rgba(255,157,46,.18), transparent 26%),
+        linear-gradient(135deg,#03050a 0%,#07111f 58%,#03050a 100%);
+      background-attachment:fixed;
+    }
+    body:before{
+      content:"";position:fixed;inset:0;pointer-events:none;opacity:.42;
+      background-image:linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px, transparent 1px);
+      background-size:36px 36px;
+      mask-image:radial-gradient(circle at center, black 0%, transparent 82%);
+    }
+    header{
+      color:white;padding:34px 18px 28px;border-bottom:1px solid rgba(53,186,255,.28);
+      background:linear-gradient(135deg,rgba(5,8,15,.95),rgba(7,24,42,.96) 58%,rgba(39,22,7,.94));
+      box-shadow:0 18px 52px rgba(0,0,0,.34);
+    }
+    .wrap{max-width:1120px;margin:0 auto;position:relative;z-index:1;}
+    h1{font-size:30px;margin:0 0 8px;font-weight:800;letter-spacing:.02em;color:#ffffff;text-shadow:0 0 22px rgba(53,186,255,.28);}
+    .sub{opacity:.9;font-size:15px;max-width:900px;color:#b9cbe0;}
+    main{padding:22px 18px 44px;}
+    section{margin:18px 0 26px;}
+    h2{font-size:22px;margin:0 0 12px;border-left:5px solid var(--orange);padding-left:10px;color:#f6fbff;}
+    h3{font-size:17px;margin:0 0 8px;}
+    .note{background:linear-gradient(180deg,rgba(15,26,43,.96),rgba(9,16,28,.96));border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0;color:#c5d6e8;box-shadow:var(--shadow);}
+    .note strong{color:#ffffff;}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+    .card{background:linear-gradient(180deg,rgba(14,25,42,.96),rgba(8,14,24,.96));border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--shadow);}
+    .card.geo{border-top:4px solid var(--blue);}
+    .card.tour{border-top:4px solid var(--orange);}
+    .num{display:inline-block;background:var(--softBlue);color:var(--blue);font-weight:700;border-radius:999px;padding:2px 10px;font-size:13px;margin-bottom:8px;border:1px solid rgba(53,186,255,.25);}
+    .tour .num{background:var(--softOrange);color:var(--orange);border-color:rgba(255,157,46,.30);}
+    .title{font-weight:800;font-size:17px;line-height:1.45;margin-bottom:6px;color:#ffffff;}
+    .subtitle{font-weight:650;color:#9fd7ff;margin-bottom:10px;}
+    .tour .subtitle{color:#ffd3a1;}
+    .meta{display:grid;grid-template-columns:86px 1fr;gap:5px 8px;font-size:14px;}
+    .label{color:#8fa3b8;font-weight:700;}
+    .tag{display:inline-block;border:1px solid rgba(143,163,184,.34);border-radius:999px;padding:1px 8px;margin:2px 5px 2px 0;font-size:12px;color:#d9e8f8;background:rgba(255,255,255,.05);}
+    .easy{color:var(--green);font-weight:700;}.mid{color:var(--orange);font-weight:700;}.hard{color:var(--purple);font-weight:700;}
+    table{width:100%;border-collapse:collapse;background:rgba(11,18,32,.96);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);}
+    th,td{border-bottom:1px solid rgba(72,164,255,.18);padding:10px;text-align:left;vertical-align:top;font-size:14px;}
+    th{background:rgba(53,186,255,.10);color:#eaf2ff;}
+    td{color:#c5d6e8;}
+    tr:last-child td{border-bottom:0;}
+    .checklist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;}
+    .mini{background:linear-gradient(180deg,rgba(14,25,42,.96),rgba(8,14,24,.96));border:1px solid var(--line);border-radius:14px;padding:12px;font-size:14px;color:#c5d6e8;box-shadow:var(--shadow);}
+    .mini b{display:block;margin-bottom:5px;color:#ffffff;}
+    .footer{font-size:13px;color:#8fa3b8;margin-top:28px;text-align:center;}
+    .print{position:fixed;right:18px;bottom:18px;border:1px solid rgba(255,157,46,.45);border-radius:999px;background:linear-gradient(135deg,#ff9d2e,#ff6a2a);color:#08111d;padding:10px 16px;font-weight:800;box-shadow:0 10px 24px rgba(255,106,42,.26);cursor:pointer;z-index:10;}
+    @media (max-width: 760px){
+      header{padding:26px 14px 22px;} h1{font-size:23px;line-height:1.28;} .sub{font-size:14px;}
+      main{padding:16px 12px 34px;} h2{font-size:19px;}
+      .grid{grid-template-columns:1fr;} .checklist{grid-template-columns:1fr;}
+      .card,.mini,.note{border-radius:13px;padding:13px;}
+      .meta{grid-template-columns:78px 1fr;font-size:13px;}
+      .title{font-size:16px;}.subtitle{font-size:14px;}
+      table,thead,tbody,tr,th,td{display:block;} thead{display:none;} tr{border-bottom:1px solid rgba(72,164,255,.22);padding:8px 0;} td{border-bottom:0;padding:5px 10px;} td::before{content:attr(data-label);display:block;color:#8fa3b8;font-weight:700;font-size:12px;margin-bottom:2px;}
+      .print{display:none;}
+    }
+    @media print{.print{display:none;} body{background:#fff;color:#000;} body:before{display:none;} .card,.mini,.note,table{box-shadow:none;} header{background:#102a56!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>2027届本科毕业论文选题参考手册</h1>
+      <div class="sub">黄冈师范学院地理与旅游学院｜地理科学、旅游管理专业选题参考。地理科学题目已按七年级上册、七年级下册、八年级下册国家与地区内容重新筛选，正式题目可根据学生兴趣、数据可获得性、实地条件和指导教师意见进一步微调。</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section>
+      <h2>一、选题前先看这4个问题</h2>
+      <div class="checklist">
+        <div class="mini"><b>1. 数据能不能拿到？</b>公开DEM、教材、政府名录、问卷和访谈资料优先。</div>
+        <div class="mini"><b>2. 软件能不能完成？</b>不要为了“高级”而选过难软件；能稳定出成果最重要。</div>
+        <div class="mini"><b>3. 田野能不能实施？</b>优先选择1天内能完成核查、拍照或访谈的题目。</div>
+        <div class="mini"><b>4. 题目会不会撞题？</b>主标题、研究对象、方法路径和成果形式要拉开差异。</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>二、地理科学专业候选题目（10个）</h2>
+      <div class="grid">
+        <article class="card geo">
+          <span class="num">地理01</span>
+          <div class="title">大别山典型地貌观察点的乡土地理资源整理与教学转化</div>
+          <div class="subtitle">——以中图版七年级上册《地形图》为例</div>
+          <div class="meta">
+            <div class="label">适合学生</div><div>愿意外出观察、拍照记录、整理乡土地理材料的学生。</div>
+            <div class="label">主要工作</div><div>选取大别山或黄冈周边典型地貌观察点，整理照片、位置、地貌特征，制作观察点地图、资源卡片和课堂任务单。</div>
+            <div class="label">软件要求</div><div><span class="tag">手机拍照/GPS</span><span class="tag">在线地图</span><span class="tag">PPT</span><span class="tag">QGIS可选</span><span class="mid">较低—中等</span></div>
+            <div class="label">田野数据</div><div>建议1—2天田野，采集照片80—120张、GPS点10—20个；记录地形部位、地貌现象和教学解释点。</div>
+          </div>
+        </article>
+        <article class="card geo">
+          <span class="num">地理02</span>
+          <div class="title">初中生通学经验中的城市空间认知特征研究</div>
+          <div class="subtitle">——以中图版七年级上册《地图》生活化学习内容为例</div>
+          <div class="meta">
+            <div class="label">适合学生</div><div>表达能力较好，能完成问卷、认知地图和访谈整理的学生。</div>
+            <div class="label">主要工作</div><div>通过通学路线绘制、认知地图和简短问卷，分析学生对学校周边道路、方向、距离和地标的认知特征，并提出地图教学启示。</div>
+            <div class="label">软件要求</div><div><span class="tag">问卷星</span><span class="tag">Excel</span><span class="tag">Word</span><span class="tag">QGIS可选</span><span class="easy">较低</span></div>
+            <div class="label">田野数据</div><div>建议40—60份匿名样本；不记录家庭精确住址，不展示可识别个人路线。</div>
+          </div>
+        </article>
+        <article class="card geo">
+          <span class="num">地理03</span>
+          <div class="title">初中地理图册中土地资源空间表达的优化研究</div>
+          <div class="subtitle">——以中图版七年级下册《土地资源与农业》为例</div>
+          <div class="meta">
+            <div class="label">适合学生</div><div>做事细致、审美较好，愿意做地图版式和图册优化的学生。</div>
+            <div class="label">主要工作</div><div>梳理土地资源利用、农业分布、耕地保护、生态环境问题等内容，优化土地资源专题图，设计读图任务和教学片段。</div>
+            <div class="label">软件要求</div><div><span class="tag">QGIS/ArcGIS</span><span class="tag">Excel</span><span class="tag">PPT/Canva</span><span class="mid">中等</span></div>
+            <div class="label">田野数据</div><div>可使用公开土地利用数据、教材图件和统计资料；可补充家乡农业样点照片。</div>
+          </div>
+        </article>
+        <article class="card geo">
+          <span class="num">地理04</span>
+          <div class="title">初中自然灾害教学中的交互式地图任务设计研究</div>
+          <div class="subtitle">——以中图版七年级下册《自然灾害与防治》为例</div>
+          <div class="meta">
+            <div class="label">适合学生</div><div>逻辑清楚，愿意设计课堂任务和地图交互活动的学生。</div>
+            <div class="label">主要工作</div><div>梳理自然灾害类型、防灾减灾和避险技能内容，制作灾害分布或避难场所任务地图，设计“灾害识别—风险判断—避险路线”课堂任务。</div>
+            <div class="label">软件要求</div><div><span class="tag">在线地图</span><span class="tag">QGIS</span><span class="tag">Leaflet/HTML可选</span><span class="hard">中等—较高</span></div>
+            <div class="label">田野数据</div><div>可采集学校或社区周边避难场所、道路、医院等10—20个点位；注意匿名和安全表述。</div>
+          </div>
+        </article>
+        <article class="card geo">
+          <span class="num">地理05</span>
+          <div class="title">风沙地貌过程的Gaea可视化建模与教学表达研究</div>
+          <div class="subtitle">——以中图版七年级下册《土地资源与农业》生态环境保护内容为例</div>
+          <div class="meta">
+            <div class="label">适合学生</div><div>已有一定Gaea 2.0接触基础，对三维地形建模和地貌过程表达感兴趣的学生。</div>
+            <div class="label">主要工作</div><div>用Gaea 2.0构建风蚀地貌、沙丘和沙地治理前后对比场景，输出静态渲染图或短动画，并转化为课堂解释图和任务单。</div>
+            <div class="label">软件要求</div><div><span class="tag">Gaea 2.0</span><span class="tag">PPT</span><span class="tag">Blender可选</span><span class="hard">较高</span></div>
+            <div class="label">田野数据</div><div>主要使用教材案例、公开荒漠化治理资料和遥感图；不要求实地田野，建议控制为风沙地貌专题。</div>
+          </div>
+        </article>
+        <article class="card geo">
+          <span class="num">地理06</span>
+          <div class="title">初中区域地理教学中交通区位关系的地图任务设计研究</div>
+          <div class="subtitle">——以中图版八年级下册《东南亚》为例</div>
+          <div class="meta">
+            <div class="label">适合学生</div><div>空间关系理解较好，愿意做地图任务单和区域联系分析的学生。</div>
+            <div class="label">主要工作</div><div>围绕马六甲海峡、东南亚“十字路口”位置、海上运输通道和区域联系，设计地图阅读任务。</div>
+            <div class="label">软件要求</div><div><span class="tag">在线地图</span><span class="tag">QGIS/ArcGIS</span><span class="tag">PPT</span><span class="mid">中等</span></div>
+            <div class="label">田野数据</div><div>使用公开地图、港口、航线、国家边界等资料；无需实地田野，可做教师访谈或课堂任务评价。</div>
+          </div>
+        </article>
+        <article class="card geo">
+          <span class="num">地理07</span>
+          <div class="title">初中区域地理教学中水资源问题的探究任务设计研究</div>
+          <div class="subtitle">——以中图版八年级下册《中东》为例</div>
+          <div class="meta">
+            <div class="label">适合学生</div><div>希望降低软件难度、擅长资料整理和教学设计的学生。</div>
+            <div class="label">主要工作</div><div>设计“为什么中东缺水”“如何因地制宜发展农业”“水资源如何影响生产生活”等探究任务。</div>
+            <div class="label">软件要求</div><div><span class="tag">Excel</span><span class="tag">PPT</span><span class="tag">在线地图</span><span class="easy">较低—中等</span></div>
+            <div class="label">田野数据</div><div>使用公开降水、河流、气候和农业资料；可访谈3—5名教师评估教学适配性。</div>
+          </div>
+        </article>
+        <article class="card geo">
+          <span class="num">地理08</span>
+          <div class="title">初中地理自然灾害认知任务的设计研究</div>
+          <div class="subtitle">——以中图版八年级下册《日本》为例</div>
+          <div class="meta">
+            <div class="label">适合学生</div><div>对地震、火山、板块构造和防灾教育感兴趣的学生。</div>
+            <div class="label">主要工作</div><div>围绕日本多地震、多火山、板块位置和防灾意识，设计灾害认知图、案例任务和课堂活动。</div>
+            <div class="label">软件要求</div><div><span class="tag">PPT</span><span class="tag">在线地图</span><span class="tag">QGIS可选</span><span class="mid">中等</span></div>
+            <div class="label">田野数据</div><div>公开地震火山分布、板块边界和灾害案例资料；不做实地调查，可做学生模拟任务。</div>
+          </div>
+        </article>
+        <article class="card geo">
+          <span class="num">地理09</span>
+          <div class="title">初中地理中资源与工业分布关联的地图表达研究</div>
+          <div class="subtitle">——以中图版八年级下册《俄罗斯》为例</div>
+          <div class="meta">
+            <div class="label">适合学生</div><div>能完成基础GIS图层叠加，愿意做资源—工业—交通综合分析的学生。</div>
+            <div class="label">主要工作</div><div>制作俄罗斯资源、工业区、城市和交通线路叠加图，分析资源分布对工业布局和区域联系的影响。</div>
+            <div class="label">软件要求</div><div><span class="tag">QGIS/ArcGIS</span><span class="tag">Excel</span><span class="tag">PPT</span><span class="mid">中等</span></div>
+            <div class="label">田野数据</div><div>公开矿产、工业城市、铁路、港口和行政边界资料；无田野要求。</div>
+          </div>
+        </article>
+        <article class="card geo">
+          <span class="num">地理10</span>
+          <div class="title">初中地理区域比较学习任务设计研究</div>
+          <div class="subtitle">——以中图版八年级下册《日本》和《俄罗斯》为例</div>
+          <div class="meta">
+            <div class="label">适合学生</div><div>比较分析能力较好，适合不想承担复杂软件训练的学生。</div>
+            <div class="label">主要工作</div><div>对比日本与俄罗斯在海陆位置、资源禀赋、工业布局、交通方式等方面的差异，设计比较学习任务单。</div>
+            <div class="label">软件要求</div><div><span class="tag">Excel</span><span class="tag">PPT</span><span class="tag">QGIS可选</span><span class="easy">较低—中等</span></div>
+            <div class="label">田野数据</div><div>使用公开地图和统计资料即可；不需要田野，可做课堂任务试评。</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+<section>
+      <h2>三、旅游管理专业候选题目（4个）</h2>
+      <div class="note"><strong>旅游管理方向说明：</strong>以下题目尽量避免复杂软件操作，重点放在资料整理、案例分析、问卷访谈、实地观察和可执行建议。地图可用在线地图截图后重新标注，统计可用Excel完成。</div>
+      <div class="grid">
+        <article class="card tour">
+          <span class="num">旅游01</span>
+          <div class="title">黄冈市非遗资源活化利用与旅游转化路径研究</div>
+          <div class="subtitle">——以代表性非遗项目为例</div>
+          <div class="meta">
+            <div class="label">主要工作</div><div>整理非遗名录，选2—3个案例，分析展示、体验、销售和旅游转化方式。</div>
+            <div class="label">工具要求</div><div><span class="tag">Excel</span><span class="tag">问卷星</span><span class="tag">在线地图</span><span class="easy">较低</span></div>
+            <div class="label">资料来源</div><div>政府公开名录、文旅部门网站、实地照片、访谈记录。</div>
+            <div class="label">田野建议</div><div>访谈3—5人，实地观察1—2个点即可。</div>
+          </div>
+        </article>
+
+        <article class="card tour">
+          <span class="num">旅游02</span>
+          <div class="title">大别山红色旅游资源研学化开发研究</div>
+          <div class="subtitle">——以黄冈市典型红色场馆为例</div>
+          <div class="meta">
+            <div class="label">主要工作</div><div>选择2—4个红色场馆，梳理资源特色，设计研学主题、路线和任务单。</div>
+            <div class="label">工具要求</div><div><span class="tag">在线地图</span><span class="tag">Excel</span><span class="tag">PPT</span><span class="easy">较低</span></div>
+            <div class="label">资料来源</div><div>场馆官网、文旅资料、实地观察、游客评价。</div>
+            <div class="label">田野建议</div><div>1条研学路线，2—4个点位，1天左右可完成。</div>
+          </div>
+        </article>
+
+        <article class="card tour">
+          <span class="num">旅游03</span>
+          <div class="title">黄冈市乡村旅游资源开发现状与优化建议</div>
+          <div class="subtitle">——以某县典型乡村旅游点为例</div>
+          <div class="meta">
+            <div class="label">主要工作</div><div>选定1个县或2—3个村，分析资源、交通、服务设施、游客体验和改进方向。</div>
+            <div class="label">工具要求</div><div><span class="tag">Excel</span><span class="tag">问卷星</span><span class="tag">在线地图</span><span class="easy">较低</span></div>
+            <div class="label">资料来源</div><div>乡村旅游点资料、实地观察、问卷和访谈。</div>
+            <div class="label">田野建议</div><div>问卷30—60份；实地核查2—3个点。</div>
+          </div>
+        </article>
+
+        <article class="card tour">
+          <span class="num">旅游04</span>
+          <div class="title">地方文化资源的旅游转化路径研究</div>
+          <div class="subtitle">——以黄冈东坡文化资源为例</div>
+          <div class="meta">
+            <div class="label">主要工作</div><div>梳理东坡文化相关景点、文本、活动与文创产品，提出旅游展示和线路组织建议。</div>
+            <div class="label">工具要求</div><div><span class="tag">资料整理</span><span class="tag">案例分析</span><span class="tag">PPT/Excel</span><span class="easy">较低</span></div>
+            <div class="label">资料来源</div><div>地方文化资料、景区介绍、游客评论、实地照片。</div>
+            <div class="label">田野建议</div><div>选择1—2个文化景点，访谈游客或工作人员3—5人。</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>四、推荐排序与选题建议</h2>
+      <table>
+        <thead><tr><th>学生类型</th><th>优先推荐</th><th>谨慎选择</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td data-label="学生类型">地理科学｜低软件门槛</td><td data-label="优先推荐">地理02、地理07、地理10</td><td data-label="谨慎选择">地理04、地理05</td><td data-label="说明">以问卷、资料整理、比较学习任务和教学设计为主，适合不想承担复杂软件训练的学生。</td></tr>
+          <tr><td data-label="学生类型">地理科学｜常规制图型</td><td data-label="优先推荐">地理01、地理03、地理06、地理08、地理09</td><td data-label="谨慎选择">地理05</td><td data-label="说明">需要掌握基础地图处理、图层叠加和图文表达，工作量适中，覆盖七年级和八年级国家、地区内容。</td></tr>
+          <tr><td data-label="学生类型">地理科学｜技术特色型</td><td data-label="优先推荐">地理04、地理05</td><td data-label="谨慎选择">地理05需确认学生能稳定使用Gaea 2.0</td><td data-label="说明">地理04可做简单交互地图任务；地理05突出Gaea 2.0风沙地貌建模，但必须控制范围，不扩展成完整系统。</td></tr>
+          <tr><td data-label="学生类型">旅游管理</td><td data-label="优先推荐">旅游01、旅游02、旅游03、旅游04</td><td data-label="谨慎选择">不建议做复杂模型和复杂GIS分析</td><td data-label="说明">以案例研究、资料整理、问卷访谈和实地观察为主，更容易形成完整论文。</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+<section>
+      <h2>五、提交初步选题（开题报告）注意事项</h2>
+      <div class="note">
+        <p><strong>1. 题目调整：</strong>主标题和副标题在开题前都可以调整。</p>
+        <p><strong>2. 前期调研：</strong>结合已有专业基础，查阅资料是否容易获得。</p>
+        <p><strong>3. 实施过程：</strong>列出数据来源、调查对象、软件工具或资料整理方法。</p>
+        <p><strong>4. 成果交付：</strong>例如地图、图册、教学设计、问卷分析、案例报告、研学路线、资源卡片等。</p>
+      </div>
+    </section>
+
+    <div class="footer">本手册仅用于2027届本科毕业论文选题参考，正式题目以学院审核和指导教师确认版本为准。</div>
+  </main>
+  <button class="print" onclick="window.print()">打印 / 保存PDF</button>
+</body>
+</html>
